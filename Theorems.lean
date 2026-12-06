@@ -2,3 +2,5 @@
 import Theorems.DunfordSchwartz.A
 import Theorems.DunfordSchwartz.B
 import Theorems.DunfordSchwartz.Equiv
+import Theorems.DunfordSchwartz.Lemmas.L1Sup
+import Theorems.DunfordSchwartz.Lemmas.LinearModulus
