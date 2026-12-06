@@ -5,3 +5,4 @@ import Theorems.DunfordSchwartz.Equiv
 import Theorems.DunfordSchwartz.Lemmas.L1Sup
 import Theorems.DunfordSchwartz.Lemmas.LinearModulus
 import Theorems.DunfordSchwartz.Lemmas.Hopf
+import Theorems.DunfordSchwartz.Lemmas.MaxIneq
